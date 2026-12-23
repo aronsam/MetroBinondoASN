@@ -824,4 +824,31 @@
 </script>
 
 </body>
+
+    <!-- ANNOUNCEMENT MODAL -->
+<div class="modal-overlay active" id="announcementModal">
+    <div class="modal-card" style="text-align: center;">
+        <div style="font-size: 40px;">📢</div>
+        <div class="modal-header" style="color: var(--accent);">ANNOUNCEMENT</div>
+        <div class="modal-body" style="font-size: 14px; line-height: 1.6;">
+            Please be informed that we will have receiving operations on the following holidays:
+            <br><br>
+            <b>December 24, 25, 30, and 31, 2026</b><br>
+            8:00 AM to 3:00 PM
+            <br><br>
+            <b>January 1, 2027</b><br>
+            12:00 PM to 3:00 PM only
+        </div>
+        <button type="button" class="btn-modal-confirm" style="width: 100%;"
+            onclick="document.getElementById('announcementModal').classList.remove('active')">OK</button>
+    </div>
+</div>
+
+<script>
+    // Kusang hindi na lalabas pagkatapos ng Jan 1, 2027, 3PM
+    if (new Date() > new Date(2027, 0, 1, 15, 0)) {
+        document.getElementById('announcementModal').classList.remove('active');
+    }
+</script>
+    
 </html>
